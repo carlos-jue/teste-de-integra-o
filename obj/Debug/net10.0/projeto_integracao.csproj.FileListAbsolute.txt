@@ -1,0 +1,14 @@
+C:\Users\li\Desktop\projeto_integracao\bin\Debug\net10.0\projeto_integracao.exe
+C:\Users\li\Desktop\projeto_integracao\bin\Debug\net10.0\projeto_integracao.deps.json
+C:\Users\li\Desktop\projeto_integracao\bin\Debug\net10.0\projeto_integracao.runtimeconfig.json
+C:\Users\li\Desktop\projeto_integracao\bin\Debug\net10.0\projeto_integracao.dll
+C:\Users\li\Desktop\projeto_integracao\bin\Debug\net10.0\projeto_integracao.pdb
+C:\Users\li\Desktop\projeto_integracao\obj\Debug\net10.0\projeto_integracao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\li\Desktop\projeto_integracao\obj\Debug\net10.0\projeto_integracao.AssemblyInfoInputs.cache
+C:\Users\li\Desktop\projeto_integracao\obj\Debug\net10.0\projeto_integracao.AssemblyInfo.cs
+C:\Users\li\Desktop\projeto_integracao\obj\Debug\net10.0\projeto_integracao.csproj.CoreCompileInputs.cache
+C:\Users\li\Desktop\projeto_integracao\obj\Debug\net10.0\projeto_integracao.dll
+C:\Users\li\Desktop\projeto_integracao\obj\Debug\net10.0\refint\projeto_integracao.dll
+C:\Users\li\Desktop\projeto_integracao\obj\Debug\net10.0\projeto_integracao.pdb
+C:\Users\li\Desktop\projeto_integracao\obj\Debug\net10.0\projeto_integracao.genruntimeconfig.cache
+C:\Users\li\Desktop\projeto_integracao\obj\Debug\net10.0\ref\projeto_integracao.dll
